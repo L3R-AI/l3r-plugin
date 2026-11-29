@@ -1,6 +1,6 @@
 # <img src=".claude-plugin/icon.png" alt="" width="40" height="40" align="absmiddle"> L3R Plugin
 
-US property lookups for AI agents: the L3R MCP server plus a skill for using it.
+US property, zoning, city records and energy data for AI agents: the L3R MCP server plus a skill for using it.
 
 1. **MCP server:** the read-only [L3R MCP Server](https://github.com/L3R-AI/l3r-mcp) at `https://mcp.l3r.io/mcp`. Property, zoning, hazard, Census and energy facts, with a map of the lot, for any US address or parcel number. If you already have the L3R connector, you see one set of tools, not two.
 2. **Skill:** `l3r-property` tells Claude which tool answers which question, to look up one property per call, to show each answer card as returned, and to treat a missing value as not held.
@@ -25,7 +25,7 @@ The plugin runs no code and fetches nothing itself. When Claude calls an L3R too
 
 [Terms of use](https://mcp.l3r.io/terms) and [privacy policy](https://mcp.l3r.io/privacy).
 
-For municipal code, permits and rights, visit [3drights.com](https://3drights.com).
+For owners, values and rights, visit [3drights.com](https://3drights.com).
 
 ## Contact
 
