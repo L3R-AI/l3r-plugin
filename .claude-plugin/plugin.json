@@ -1,7 +1,7 @@
 {
   "name": "l3r",
   "displayName": "L3R",
-  "version": "1.1.0",
+  "version": "1.40.0",
   "description": "US property, zoning, city records and energy data for AI agents: the L3R MCP server plus a skill for using it.",
   "author": {
     "name": "L3R, Inc.",

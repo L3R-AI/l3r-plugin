@@ -1,11 +1,11 @@
 ---
 name: l3r-property
-description: Answer questions about one US property, parcel, city or site with the L3R connector. Use when the user asks what is at an address, its parcel number, building facts, zoning, permits and planning cases, hazards, flood or wetlands, Census figures, what is nearby, its utilities, a city's hearings, budgets, ordinances, municipal code or affordable housing, data center projects, or about a power plant, grid operator or coal shipments.
+description: Answer questions about US property, places, energy, markets and the world with the L3R connector. Use when the user asks about an address, parcel, building facts, zoning, permits, hazards, a site screen or schools; a city's records, code, budget or elections; power plants, the grid or data center projects; a company, fund, bank, stablecoin or roll-up; trade, freight or the economy; or a country outside the US.
 ---
 
 # Using L3R
 
-L3R's tools are read-only and answer for one property, facility, city or area at a time.
+L3R's tools are read-only and answer for one property, facility, place, company or country at a time.
 
 ## Pick the tool
 
@@ -44,7 +44,23 @@ Use the tool that answers the question asked. Call another only when the user as
 | Power flows between grid operators | `grid_interchange` |
 | Coal shipped from mines to a plant | `coal_shipments` |
 | Mineral output from federal and tribal lands | `mineral_production` |
-| Ranked lists of seaports, risk tracts or power plants | `list_reference_data` |
+| Ranked lists and counts, from ports and power plants to funds, banks, order routing, roll-ups and stablecoins | `list_reference_data` |
+| What a public company files, its US sites, federal contracts, layoffs, backlogs and aircraft | `company_footprint` |
+| Spills, EPA enforcement and health assessments for a county | `contamination_for_county` |
+| Federal debt and the figures around it | `debt_clock` |
+| Release reports, reactor trips, grid disturbances and pipeline incidents | `disruptions` |
+| Certified election results for a county or place | `elections_for_place` |
+| What was on a lot over time, from old maps and Sanborn atlases | `history_for_property` |
+| An industry's size, inputs and sites, or a place's economy by industry | `industry` |
+| Who runs the power, gas, water, roads, rail, airport, port and hospital for an address | `infrastructure_operators` |
+| Parks, health, air, toxic releases and housing growth for a place | `livability_for_place` |
+| Rates, GDP, inflation, jobs, commodities, credit or drought | `market_signals` |
+| A city or county in sections, from budget and people to economy and transport | `place_pulse` |
+| Federal land sales, exchanges, leases and projects near a place | `public_lands_for_place` |
+| A public or private school or college by name | `school_lookup` |
+| Zoned and nearby schools and colleges for an address | `schools_for_property` |
+| Ports, routes, rail, air, river freight, border crossings, the Panama Canal, aerospace backlogs | `supply_chain` |
+| A country outside the US, or how G7 or BRICS compare | `world_for_country` |
 
 ## Rules
 
