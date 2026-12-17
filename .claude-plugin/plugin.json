@@ -1,8 +1,8 @@
 {
   "name": "l3r",
   "displayName": "L3R",
-  "version": "1.40.0",
-  "description": "US property, zoning, city records and energy data for AI agents: the L3R MCP server plus a skill for using it.",
+  "version": "1.44.0",
+  "description": "US property, zoning, city records, energy, minerals, trade, banks, settlement and sanctions data from official public sources: the L3R MCP server plus a skill for using it.",
   "author": {
     "name": "L3R, Inc.",
     "url": "https://3drights.com"
@@ -23,6 +23,9 @@
     "energy",
     "mcp",
     "maps",
-    "power plants"
+    "power plants",
+    "banks",
+    "stablecoins",
+    "sanctions"
   ]
 }
