@@ -1,6 +1,6 @@
 <h1 align="center"><img src=".claude-plugin/icon.png" alt="" width="40" height="40" align="absmiddle"> L3R Plugin</h1>
 
-<p align="center">The Claude Code plugin for the <a href="https://github.com/L3R-AI/l3r-mcp">L3R MCP Server</a>. Free, read-only, no account.</p>
+<p align="center">The Claude Code plugin for the <a href="https://github.com/L3R-AI/l3r-mcp">L3R MCP Server</a>.</p>
 
 ## What it adds
 
