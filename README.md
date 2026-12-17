@@ -25,7 +25,7 @@ claude --plugin-dir ./l3r-plugin
 
 The plugin runs no code and fetches nothing itself. When Claude calls an L3R tool, the address, parcel number or ID goes to `mcp.l3r.io`, which also sees your network address and does not log the address you typed. Addresses L3R doesn't hold are looked up with the U.S. Census Bureau's public geocoder. Answers never include owners, values or sales.
 
-[Terms of use](https://mcp.l3r.io/terms) and [privacy policy](https://mcp.l3r.io/privacy).
+[Terms of use](https://mcp.l3r.io/terms), [privacy policy](https://mcp.l3r.io/privacy) and [licensing](LICENSING.md).
 
 ## Contact
 
