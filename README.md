@@ -13,9 +13,11 @@ If you already have the L3R connector, you see one set of tools, not two. Tools,
 
 ## Install
 
-**Claude:** add **L3R** from the plugin directory, then connect it from the plugin's **Connectors** tab.
+### Claude
 
-**Claude Code:**
+Add **L3R** from the plugin directory, then connect it from the plugin's **Connectors** tab.
+
+### Claude Code
 
 ```sh
 claude --plugin-dir ./l3r-plugin
