@@ -1,6 +1,6 @@
 ---
 name: l3r-property
-description: Answer questions about US property, places, energy, markets and the world with the L3R connector. Use when the user asks about an address, parcel, building facts, zoning, permits, hazards, a site screen or schools; a city's records, code, budget or elections; power plants, the grid or data center projects; a company, fund, bank, stablecoin or roll-up; trade, freight or the economy; or a country outside the US.
+description: Answer questions about US property, places, energy, markets and the world with the L3R connector. Use when the user asks about an address, parcel, building facts, zoning, permits, hazards, a site screen or schools; a city's records, code, budget or elections; power plants, the grid or data center projects; a company, fund, bank, stablecoin, crypto licence, payment system, sanctions list or roll-up; trade, freight or the economy; or a country outside the US.
 ---
 
 # Using L3R
@@ -61,6 +61,16 @@ Use the tool that answers the question asked. Call another only when the user as
 | Zoned and nearby schools and colleges for an address | `schools_for_property` |
 | Ports, routes, rail, air, river freight, border crossings, the Panama Canal, aerospace backlogs | `supply_chain` |
 | A country outside the US, or how G7 or BRICS compare | `world_for_country` |
+
+## Banks, stablecoins and payments
+
+All through `list_reference_data`, one `list` per call:
+
+- **Bank health:** `list: "bank_system_reports"`. `topic` picks a system series (e.g. `derivatives`, `cre_concentration`); `topic: "bank"` with `entity` (exact legal name, RSSD, FDIC cert, LEI or CIK) gives one bank. An unknown topic returns the valid ones.
+- **Stablecoin reserves:** `list: "stablecoin_reserves"`, optionally `token`. Issuers' filed reserves and on-chain supply.
+- **Crypto licences:** `list: "crypto_licences"` by `country` (two-letter code) or `entity`. Registers not held are named under "Not shown".
+- **Payment systems:** `list: "payment_systems"` with `country`. Payment system volumes and the average cost of sending $200 there.
+- **Sanctions:** `list: "sanctions_screening"` with `query` (name, LEI, IMO or address).
 
 ## Rules
 
