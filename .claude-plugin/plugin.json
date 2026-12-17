@@ -8,6 +8,7 @@
     "url": "https://3drights.com"
   },
   "homepage": "https://3drights.com",
+  "license": "CC-BY-4.0",
   "privacyPolicyUrl": "https://mcp.l3r.io/privacy",
   "repository": "https://github.com/L3R-AI/l3r-plugin",
   "documentationUrl": "https://github.com/L3R-AI/l3r-mcp",
