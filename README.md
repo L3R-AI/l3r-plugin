@@ -1,11 +1,15 @@
-# <img src=".claude-plugin/icon.png" alt="" width="40" height="40" align="absmiddle"> L3R Plugin
+<h1 align="center"><img src=".claude-plugin/icon.png" alt="" width="40" height="40" align="absmiddle"> L3R Plugin</h1>
 
-The Claude Code plugin for the [L3R MCP Server](https://github.com/L3R-AI/l3r-mcp): US property, zoning, city records, energy, minerals, trade, banks, settlement and sanctions data from official public sources.
+<p align="center">The Claude Code plugin for the <a href="https://github.com/L3R-AI/l3r-mcp">L3R MCP Server</a>. Free, read-only, no account.</p>
 
-- **MCP server:** read-only, at `https://mcp.l3r.io/mcp`. If you already have the L3R connector, you see one set of tools, not two.
-- **Skill:** `l3r-property` tells Claude which tool answers which question, to look up one property per call, to show each answer card as returned, and to treat a missing value as not held.
+## What it adds
 
-Free, read-only, no account. Tools, coverage and limits: [L3R-AI/l3r-mcp](https://github.com/L3R-AI/l3r-mcp).
+| | |
+|---|---|
+| **MCP server** | `https://mcp.l3r.io/mcp`, with US property, zoning, city records, energy, minerals, trade, banks, settlement and sanctions data from official public sources |
+| **Skill** | `l3r-property`, which tells Claude which tool answers which question, to look up one property per call, to show answer cards as returned, and to treat a missing value as not held |
+
+If you already have the L3R connector, you see one set of tools, not two. Tools, coverage and limits are in [L3R-AI/l3r-mcp](https://github.com/L3R-AI/l3r-mcp).
 
 ## Install
 
@@ -17,19 +21,19 @@ Free, read-only, no account. Tools, coverage and limits: [L3R-AI/l3r-mcp](https:
 claude --plugin-dir ./l3r-plugin
 ```
 
-## Data
+## Data and privacy
 
-The plugin runs no code and fetches nothing itself. When Claude calls an L3R tool, the address, parcel number or ID goes to `mcp.l3r.io`, which also sees your network address and does not log the address you typed. Addresses L3R doesn't hold are looked up with the U.S. Census Bureau's public geocoder. Answers come from public records and never include owners, values or sales.
+The plugin runs no code and fetches nothing itself. When Claude calls an L3R tool, the address, parcel number or ID goes to `mcp.l3r.io`, which also sees your network address and does not log the address you typed. Addresses L3R doesn't hold are looked up with the U.S. Census Bureau's public geocoder. Answers never include owners, values or sales.
 
 [Terms of use](https://mcp.l3r.io/terms) and [privacy policy](https://mcp.l3r.io/privacy).
 
-For owners, values and rights, visit [3drights.com](https://3drights.com).
-
 ## Contact
 
-- Feedback: [feedback@l3r.io](mailto:feedback@l3r.io)
-- Questions: [mcp@l3r.io](mailto:mcp@l3r.io)
+| | |
+|---|---|
+| Feedback | [feedback@l3r.io](mailto:feedback@l3r.io) |
+| Questions | [mcp@l3r.io](mailto:mcp@l3r.io) |
 
 ---
 
-Built by L3R, Real Property Intelligence
+<p align="center"><sub>Built by L3R, Real Property Intelligence.</sub></p>
