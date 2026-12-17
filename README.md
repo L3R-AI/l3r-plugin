@@ -36,4 +36,4 @@ The plugin runs no code and fetches nothing itself. When Claude calls an L3R too
 
 ---
 
-<p align="center"><sub>Built by L3R, Real Property Intelligence. For owners, values and rights, visit <a href="https://3drights.com">3drights.com</a>.</sub></p>
+<p align="center"><sub>Built by L3R, Real Property Intelligence.</sub></p>
